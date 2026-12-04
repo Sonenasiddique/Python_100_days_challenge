@@ -32,10 +32,10 @@ if pick_1 == 'left':
     print("you can continue your treasure finding path :")
     pick2 = input("you hve come to lake there is an island you want to swim or wait ? Type 'Swim' or  'Wait' ").lower()
     if pick2 == 'wait':
-        print("cograts! you have Reach the 2nd level .")
+        print("cograts ! you have Reach the 2nd level .")
         pick3 = input("Which Door  you Want  to choose ? Type  'Red'  , 'Blue' or  'Yellow' ").lower()
         if pick3 =='yellow' :
-            print("Congrats! YOU Reach the treasure. \nYou Win")
+            print("Congrats ! YOU Reach the treasure. \nYou Win")
         elif pick3 ==  'red' :
             print("Opps!  you are one level  away . \n Game Over")
         else :
