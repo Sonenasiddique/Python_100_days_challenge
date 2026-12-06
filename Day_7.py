@@ -1,4 +1,4 @@
-
+# Hanhman Game challenge 
 stages = ['''
   +---+
   |   |
@@ -76,7 +76,8 @@ lives = 6
 word_list = ["python", "computer", "keyboard", "mouse", "laptop", "hangman", "developer"]
 
 choose_word = random.choice(word_list)
-print(choose_word)
+# Uncomment it if want to check the choose word in case if your guess is getting wrong again and again 
+#print(choose_word)
 
 
 placeholder = ""
