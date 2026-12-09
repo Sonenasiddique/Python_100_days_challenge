@@ -55,7 +55,7 @@ def ceaser(message_text,shift_count,choose):
       
 while  decision != False:
  direction = input("Do You want to  encrypt or decrypt your message  for encode type  encrypt and for decode type decrypt\n").lower()
- text = input("Type your message\n")
+ text = input("Type your message\n").lower()
  shift = int(input("Type the shift number\n"))
  if text not in alphabet :
     decision = False
